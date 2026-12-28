@@ -4,7 +4,10 @@ LearningPath is a web-based learning platform designed to help users manage thei
 
 ## 🌐 Live Demo
 
-🚀 **Visit LearningPath:** https://learningpath-main.vercel.app/
+- 🚀 **Frontend (Vercel):** [https://learningpath-main.vercel.app/](https://learningpath-main.vercel.app/)
+- ⚙️ **Backend API (Render):** [https://learningpath-main.onrender.com](https://learningpath-main.onrender.com)
+
+> *Note: The backend is hosted on Render's free tier, so the first request after inactivity may take ~50 seconds to wake up.*
 
 ---
 

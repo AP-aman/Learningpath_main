@@ -1,64 +1,196 @@
-# 🎯 LearningPath – Interactive Career & Learning Platform
+# 🚀 LearningPath – Personalized Learning Platform
 
-An interactive career and learning platform designed to help students explore career opportunities, identify required skills, and create structured learning roadmaps to achieve their goals.
+LearningPath is a web-based learning platform designed to help users manage their learning journey, track progress, build daily learning habits, and improve their skills through a structured learning experience.
 
-## 🚀 Live Demo
+## ✨ Features
 
-[Visit LearningPath](https://learningpath-main.vercel.app)
+- **User Registration:** Create an account using name, email, and password.
+- **User Login:** Secure authentication using email and password.
+- **JWT Authentication:** Token-based authentication with 30-day expiry.
+- **Secure Cookies:** HTTP-only cookies for authentication token storage.
+- **User Profile Management:** Update user information and learning progress.
+- **Learning Streak:** Track daily learning activity and maintain consistency.
+- **Skill Management:** Manage learning-related skills through REST APIs.
+- **Protected Backend:** Authentication and authorization support.
 
-## 📌 About The Project
+## 🛠️ Tech Stack
 
-Choosing the right career path and understanding which skills to learn can be challenging for students.
+| Category | Technology |
+|---|---|
+| Frontend | React 18.2 |
+| Language | JavaScript |
+| Frontend Setup | Create React App |
+| Backend | Node.js |
+| Backend Framework | Express.js |
+| Database | MongoDB |
+| ODM | Mongoose |
+| Authentication | JWT |
+| Password Security | bcryptjs |
+| API Architecture | REST API |
+| Middleware | CORS, dotenv, Morgan |
 
-LearningPath aims to simplify this journey by providing structured career roadmaps, interactive flowcharts, skill tracking, and a progress dashboard in one platform.
-
-## ✨ Key Features
-
-- **Career Roadmaps:** Explore structured learning paths for different career goals.
-- **User Authentication:** Secure user registration and login functionality.
-- **Skill Tracking:** Identify and track the skills required for career goals.
-- **Interactive Flowcharts:** Visualize career paths and learning journeys.
-- **Progress Dashboard:** Monitor learning progress in one place.
-- **Backend APIs & Database:** Store and retrieve application data through backend APIs.
-
-## 🛠️ Project Structure
+## 📁 Project Structure
 
 ```text
 Learningpath_main/
 │
 ├── frontend/
+│   ├── public/
+│   ├── src/
+│   └── package.json
 │
 ├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── controllers/
+│   ├── routes/
+│   ├── utils/
+│   │   └── generateToken.js
+│   ├── server.js
+│   └── package.json
 │
 └── README.md
 ```
 
-## ⚙️ Tech Stack
+## ⚙️ Installation & Setup
 
-The project uses a separate frontend and backend architecture, with APIs connecting the application to its database.
+### 1. Clone the Repository
 
-*Exact technologies and versions will be documented after verifying the project dependencies.*
+```bash
+git clone <YOUR_GITHUB_REPOSITORY_URL>
+cd Learningpath_main
+```
+
+### 2. Backend Setup
+
+```bash
+cd backend
+npm install
+```
+
+Create a `.env` file inside the backend folder.
+
+**Backend Environment Variables:**
+
+```env
+PORT=5000
+NODE_ENV=development
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secure_secret_key
+CLIENT_URL=http://localhost:3000
+```
+
+### 3. Start Backend Server
+
+For development:
+
+```bash
+npm run dev
+```
+
+For production:
+
+```bash
+npm start
+```
+
+Backend runs on:
+
+```text
+http://localhost:5000
+```
+
+### 4. Frontend Setup
+
+Open a new terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+Create a `.env` file inside the frontend folder.
+
+**Frontend Environment Variables:**
+
+```env
+REACT_APP_API_URL=http://localhost:5000
+```
+
+Start the frontend:
+
+```bash
+npm start
+```
+
+Frontend runs on:
+
+```text
+http://localhost:3000
+```
+
+## 🔐 Authentication & Security
+
+LearningPath implements secure authentication using:
+
+- JSON Web Tokens (JWT).
+- bcryptjs for password hashing.
+- HTTP-only cookies for token storage.
+- Credential-enabled frontend API requests.
+- CORS configuration for frontend-backend communication.
+
+JWT tokens have a configured expiry of 30 days.
+
+**Security Note:** Never upload `.env` files, database credentials, or JWT secrets to GitHub.
+
+## 🌐 API Overview
+
+Base URL:
+
+```text
+http://localhost:5000
+```
+
+| API Endpoint | Description |
+|---|---|
+| `/` | Backend server status |
+| `/api/users` | User-related APIs |
+| `/api/skills` | Skill-related APIs |
+
+## 🗄️ Database Configuration
+
+The project uses MongoDB with Mongoose for database connectivity and data management.
+
+The MongoDB connection is configured in:
+
+```text
+backend/config/db.js
+```
+
+Provide a valid MongoDB connection string through `MONGO_URI`.
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+Add your actual application screenshots here.
 
-## 💡 What I Learned
+- Home Page
+- Login Page
+- Registration Page
+- User Dashboard
+- Learning Progress
 
-- Building a full-stack application.
-- Connecting frontend and backend through APIs.
-- Implementing user authentication.
-- Working with database operations.
-- Creating interactive user interfaces.
-- Organizing application features into manageable components.
+## 🚀 Future Enhancements
+
+- Enhanced learning analytics.
+- Personalized learning recommendations.
+- Improved dashboard experience.
+- Additional skill-tracking features.
 
 ## 👨‍💻 Author
 
-**Aman Kumar Puri**
-
-- GitHub: [@AP-aman](https://github.com/AP-aman)
-- LinkedIn: [Add your LinkedIn profile URL]
+**LearningPath Development Team**
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
+⭐ If you find this project interesting, consider giving it a star on GitHub!
+

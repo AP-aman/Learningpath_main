@@ -180,14 +180,17 @@ Provide a valid MongoDB connection string through `MONGO_URI`.
 
 ## 📸 Screenshots
 
-Add your actual application screenshots here.
+### Home Page
+<img width="1897" height="916" alt="Screenshot 2026-12-29 023848" src="https://github.com/user-attachments/assets/2bc99624-8507-46ce-b426-74cbc9f87de1" />
 
-- Home Page
-- Login Page
-- Registration Page
-- User Dashboard
-- Learning Progress
 
+
+### Login Page
+<img width="1901" height="892" alt="Screenshot 2026-12-29 024254" src="https://github.com/user-attachments/assets/7e5cc2ae-d3ca-46fb-9b06-1f8f41e9db93" />
+
+
+### Dashboard
+![Dashboard](<github-generated-image-url>)
 ## 🚀 Future Enhancements
 
 - Enhanced learning analytics.
@@ -197,7 +200,8 @@ Add your actual application screenshots here.
 
 ## 👨‍💻 Author
 
-**LearningPath Development Team**
+**Aman Puri**  
+- GitHub: [@AP-aman](https://github.com/AP-aman)
 
 ---
 

@@ -57,7 +57,7 @@ Learningpath_main/
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/AP-aman/Learningpath_main.git
 cd Learningpath_main
 ```
 

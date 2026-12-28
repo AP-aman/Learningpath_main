@@ -2,6 +2,12 @@
 
 LearningPath is a web-based learning platform designed to help users manage their learning journey, track progress, build daily learning habits, and improve their skills through a structured learning experience.
 
+## 🌐 Live Demo
+
+🚀 **Visit LearningPath:** https://learningpath-main.vercel.app/
+
+---
+
 ## ✨ Features
 
 - **User Registration:** Create an account using name, email, and password.
